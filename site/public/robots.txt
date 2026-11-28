@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jdcl.xn--lckk8b8ks65l64d.jp/sitemap.xml

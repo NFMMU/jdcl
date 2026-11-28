@@ -1,0 +1,4 @@
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@nfmmu/udon-react@0.1.2-rc.0 || 0.2.0-rc.1'

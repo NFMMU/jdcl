@@ -1,0 +1,16 @@
+{
+  "name": "Japan Digital Creators License",
+  "short_name": "JDCL",
+  "description": "日本のデジタル創作物のための、フラグ組み合わせ式ライセンス。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#99661a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
